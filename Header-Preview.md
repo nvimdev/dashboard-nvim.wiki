@@ -50,6 +50,9 @@
 
 ![lambada](https://user-images.githubusercontent.com/41671631/88397409-72ce6800-cdf6-11ea-9d8b-c74592d0c2ae.png)
 
+## hydra
+![](https://user-images.githubusercontent.com/41671631/88455625-6e16bc00-cea9-11ea-9d5c-ef6b5a400777.png)
+
 ## commicgirl
 
 ![commicgirl](https://user-images.githubusercontent.com/41671631/88369994-ca9fab80-cdc3-11ea-98a9-97817815564f.png)
