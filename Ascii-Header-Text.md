@@ -1,4 +1,4 @@
-neovim logo create by @sunjon
+neovim logo create by [@sunjon](https://github.com/sunjon)
 
 ```
 
